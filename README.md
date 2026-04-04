@@ -2,6 +2,8 @@
 
 > Complete structured AI training tasks — labeling, ranking, reviewing, red-teaming — earn SOL, and build a verified on-chain reputation.
 
+Buy here : https://pump.fun/profile/HoZ3GJMLMoiKW6qHATAMVdazzmyAPLbakxmZLz8JAKK9
+
 ---
 
 ## 🚀 Overview
